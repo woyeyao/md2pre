@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>md2pre 演示</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <style>
+    .nav-zone { position: fixed; top: 48px; bottom: 0; z-index: 10; cursor: pointer; }
+    .nav-zone--prev { left: 0; width: 15%; }
+    .nav-zone--next { right: 0; width: 15%; }
+    :fullscreen .nav-zone { top: 0; }
+    .nav-zone--prev:hover { background: linear-gradient(90deg, rgba(0,0,0,.04), transparent); }
+    .nav-zone--next:hover { background: linear-gradient(270deg, rgba(0,0,0,.04), transparent); }
+  </style>
+</head>
+<body>
+  <nav class="nav-bar">
+    <span class="nav-bar__title">md2pre 演示</span>
+    <span class="nav-bar__counter" id="slide-counter">1 / 20</span>
+    <div class="nav-bar__actions">
+      <button class="nav-bar__btn" id="theme-toggle" title="切换主题">Theme</button>
+      <button class="nav-bar__btn" id="fs-toggle" title="全屏 (F)">Fullscreen</button>
+    </div>
+  </nav>
+  <iframe id="slide-frame" class="slide-frame" src="slides/slide-000.html"></iframe>
+  <div class="nav-zone nav-zone--prev" id="nav-prev"></div>
+  <div class="nav-zone nav-zone--next" id="nav-next"></div>
+  <script>
+    window.__slides = ["slides/slide-000.html", "slides/slide-001.html", "slides/slide-002.html", "slides/slide-003.html", "slides/slide-004.html", "slides/slide-005.html", "slides/slide-006.html", "slides/slide-007.html", "slides/slide-008.html", "slides/slide-009.html", "slides/slide-010.html", "slides/slide-011.html", "slides/slide-012.html", "slides/slide-013.html", "slides/slide-014.html", "slides/slide-015.html", "slides/slide-016.html", "slides/slide-017.html", "slides/slide-018.html", "slides/slide-019.html"];
+  </script>
+  <script src="main.js"></script>
+</body>
+</html>
