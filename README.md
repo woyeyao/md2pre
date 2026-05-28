@@ -4,6 +4,8 @@
 
 [中文](./README-zh.md)
 
+live demo deriving from showcase.md: https://woyeyao.github.io/md2pre/showcase/index.html
+
 A lightweight Python tool that converts Markdown files into Material Design HTML presentations. Each slide is an independent HTML file — edit freely, present anywhere.
 
 There are many Markdown-based presentation tools available. What makes md2pre unique:
