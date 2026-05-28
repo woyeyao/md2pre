@@ -6,6 +6,8 @@
 
 [English](./README.md)
 
+在线演示，处理showcase.md而得：https://woyeyao.github.io/md2pre/showcase/index.html
+
 轻量 Python 工具，将 Markdown 转为 Material Design 风格的 HTML 演示文稿。每张 slide 是独立 HTML 文件——自由编辑，随处演示。
 
 目前已有不少 Markdown 演示工具，本项目的独特之处在于：
